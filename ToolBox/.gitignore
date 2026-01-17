@@ -1,0 +1,9 @@
+*.log
+test
+.vscode
+
+__pycache__
+*.pyc
+
+build
+*.spec

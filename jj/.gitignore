@@ -1,0 +1,13 @@
+.DS_Store
+.idea
+*.log
+tmp/
+
+result/
+result
+.direnv/
+.vagrant/
+
+*.com*
+*.tgz
+.apperl/
